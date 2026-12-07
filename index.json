@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DSH plugins",
+    "zh": "DSH 插件"
+  },
+  "plugins": [
+    {
+      "name": "dsh-tap-choice",
+      "title": {
+        "en": "Tap Choice",
+        "zh": "點選項"
+      },
+      "description": {
+        "en": "A choice fence becomes big tappable buttons; a tap writes the sentence into the composer and never sends it for you. The bundled tap-choice skill tells the model when to offer them.",
+        "zh": "把 choice 區塊變成可點的大按鈕：點一下只把那句話放進輸入區，不會替你送出；內建 tap-choice skill，模型知道什麼時候該給選項。"
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1796581673,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+          }
+        }
+      ],
+      "icon": "icons/dsh-tap-choice.svg"
+    }
+  ]
+}
